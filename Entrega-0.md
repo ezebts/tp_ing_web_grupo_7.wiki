@@ -13,36 +13,81 @@ lo que ya otros hicieron.
 
 ## [Recetas](https://elencuentro.herokuapp.com/)
   * Positivo:
-  * Negativo:
+    - Parece funcionar bien
+    - Es rápida dentro de todo
+    - Utiliza captcha
+    - Buena presentación
 
-## Salas de chat
-  * Positivo:
   * Negativo:
+    - Las imágenes tardan en cargar o no cargan
+    - No se adapta muy bien a celular
+    - Errores no manejados
 
-## Lecto escritores
+## [Salas de chat](https://webchat-ucse.herokuapp.com/)
   * Positivo:
+    - Buscador General (pero no es del todo usable)
+    - Colores llamativos y diseño
+    - Se adapta bien dentro de todo a otras pantallas
+    - Perfiles de usuario interesantes
+
   * Negativo:
+    - El buscador general no es muy usable
+    - Errores no manejados
+    - Algunos mensajes del chat se muestran raros
+
+## [Leelo](https://leelo-iw.herokuapp.com/)
+  * Positivo:
+    - Buen diseño y adaptable
+    - Usa captcha y diferentes validaciones de pswd
+
+  * Negativo:
+    - No muestra contenido en la primer pantalla, solo mensaje y login
+    - No deja ingresar como invitado
+    - Errores no manejados
 
 ## Jaguarun
   * Positivo:
+    - Buena presentación incial aunque no muestra directo el contenido
+    - Tiene foro
+
   * Negativo:
+    - Muchos clicks para acceder a busqueda, podría haber un buscador general en la principal
+    - No hay validaciones / feedback de errores
 
 ## Comunidades educativas
    * Positivo:
+     - Buscador accesible al inicio
+     - Es rápida dentro de todo
+
    * Negativo:
+     - No es muy usable en celular
+     - Las materias que muestran son siempre las mismas independiente del nivel
+     - Diseño apagado
 
 ## My little pixel
   * Positivo:
-  * Negativo:
+    - Diseño y Arte llamativos, se ve bien
+    - Intersante idea
+    - Validaciones y Captcha
 
-### Vivis en carpa
+  * Negativo:
+    - No se pudo dibujar
+    - No se puede registrar
+
+## Vivis en carpa
    * Positivo:
+    - Interesante presentación (inicio)
+    - Buscador accesible
+    - Validaciones
+
    * Negativo:
+    - El buscador a veces no funciona
+    - Falta de diseño general
 
 # Ranking
     1. Recetas
     2. Salas de chat
-    3. Lecto escritores
+    3. Leelo
     4. Jaguarun
     5. Comunidades educativas
     6. My little pixel
