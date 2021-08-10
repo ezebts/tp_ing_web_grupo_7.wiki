@@ -78,7 +78,7 @@ lo que ya otros hicieron.
    * Positivo:
     - Interesante presentación (inicio)
     - Buscador accesible
-    - Validaciones
+    - Validaciones en forms
 
    * Negativo:
     - El buscador a veces no funciona
