@@ -12,32 +12,32 @@ lo que ya otros hicieron.
 # Revisión de otros sitios 2020:
 
 ## [Recetas](https://elencuentro.herokuapp.com/)
-  ### Positivo:
-  ### Negativo:
+  * Positivo:
+  * Negativo:
 
 ## Salas de chat
-  ### Positivo:
-  ### Negativo:
+  * Positivo:
+  * Negativo:
 
 ## Lecto escritores
-  ### Positivo:
-  ### Negativo:
+  * Positivo:
+  * Negativo:
 
 ## Jaguarun
-  ### Positivo:
-  ### Negativo:
+  * Positivo:
+  * Negativo:
 
 ## Comunidades educativas
-   ### Positivo:
-   ### Negativo:
+   * Positivo:
+   * Negativo:
 
 ## My little pixel
-  ### Positivo:
-  ### Negativo:
+  * Positivo:
+  * Negativo:
 
 ### Vivis en carpa
-   ### Positivo:
-   ### Negativo:
+   * Positivo:
+   * Negativo:
 
 ### Ranking
     1. Recetas
