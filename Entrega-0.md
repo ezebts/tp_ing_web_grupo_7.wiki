@@ -9,7 +9,7 @@ atractiva dónde podrán recibir feedback de otras personas como comentarios, pu
 plataformas. La misma podría servir cómo inspiración para gente que esté pensando en su trabajo final, podría entrar, buscar, filtrar, etc. para analizar
 lo que ya otros hicieron.
 
-# Revisión de otros sitios 2020:
+# Revisión de otros sitios 2020
 
 ## [Recetas](https://elencuentro.herokuapp.com/)
   * Positivo:
@@ -39,7 +39,7 @@ lo que ya otros hicieron.
    * Positivo:
    * Negativo:
 
-### Ranking
+# Ranking
     1. Recetas
     2. Salas de chat
     3. Lecto escritores
