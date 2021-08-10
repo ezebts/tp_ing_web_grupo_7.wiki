@@ -45,7 +45,7 @@ lo que ya otros hicieron.
     - No deja ingresar como invitado
     - Errores no manejados
 
-## Jaguarun
+## [Jaguarun](http://jaguarun.herokuapp.com/)
   * Positivo:
     - Buena presentación incial aunque no muestra directo el contenido
     - Tiene foro
@@ -54,7 +54,7 @@ lo que ya otros hicieron.
     - Muchos clicks para acceder a busqueda, podría haber un buscador general en la principal
     - No hay validaciones / feedback de errores
 
-## Comunidades educativas
+## [Comunidades educativas](http://comunidadeducativa.herokuapp.com/)
    * Positivo:
      - Buscador accesible al inicio
      - Es rápida dentro de todo
@@ -64,7 +64,7 @@ lo que ya otros hicieron.
      - Las materias que muestran son siempre las mismas independiente del nivel
      - Diseño apagado
 
-## My little pixel
+## [My little pixel](https://mylittlepixel.herokuapp.com/)
   * Positivo:
     - Diseño y Arte llamativos, se ve bien
     - Intersante idea
@@ -74,13 +74,13 @@ lo que ya otros hicieron.
     - No se pudo dibujar
     - No se puede registrar
 
-## Vivis en carpa
-   * Positivo:
+## [Vivis en carpa](http://vivisencarpa.herokuapp.com/)
+  * Positivo:
     - Interesante presentación (inicio)
     - Buscador accesible
     - Validaciones en forms
 
-   * Negativo:
+  * Negativo:
     - El buscador a veces no funciona
     - Falta de diseño general
 
