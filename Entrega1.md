@@ -35,15 +35,15 @@ En primer lugar nos motiva a desarrollar el proyecto el hecho de que actualmente
      - No poseen directamente una funcionalidad de "contra-artículo" o seguimiento de revisiones/versiones sobre el mismo.
 
 ### Redes Sociales
-    * Positivo:
-      - Ya utilizadas por los alumnos desde hace tiempo
-      - Pueden recibir feedback directo al que ya están acostumbrados
-      - Multiplataforma
-      - Algoritmos inteligentes para diferentes features (por ej. determinar feedback de interés)
+   * Positivo:
+     - Ya utilizadas por los alumnos desde hace tiempo
+     - Pueden recibir feedback directo al que ya están acostumbrados
+     - Multiplataforma
+     - Algoritmos inteligentes para diferentes features (por ej. determinar feedback de interés)
 
-    * Negativo:
-      - Son de propósito general
-      - No poseen directamente una funcionalidad de "contra-artículo" o seguimiento de revisiones/versiones sobre el mismo.
+   * Negativo:
+     - Son de propósito general
+     - No poseen directamente una funcionalidad de "contra-artículo" o seguimiento de revisiones/versiones sobre el mismo.
 
 ### Biblioteca
     * Positivo:
