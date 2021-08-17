@@ -1,2 +1,2 @@
-# Justificación del proyecto:
+# Justificación del proyecto
 Proponemos un espacio acádemico online en el que se pueda consultar, compartir y discutir el conocimiento generado a partir de los Trabajos Finales o Tésis de los alumnos de la Universidad. 
