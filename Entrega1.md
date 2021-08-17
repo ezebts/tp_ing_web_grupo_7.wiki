@@ -99,7 +99,9 @@ En primer lugar nos motiva a desarrollar el proyecto el hecho de que actualmente
    * Gabriel G:
       Tiene 24 años, estudiante avanzado universitario, finalizó su trabajo final de carrera y está tan contento con el resultado que le gustaría que otras personas vean su investigación/producto de la misma. Publica su artículo cargando el documento, dando una descripción del mismo y comienza a recibir feedback de la comunidad mediante comentarios y realiza/recibe algunas revisiones sobre el mismo.
 
-   * Lucas D:
+   * Micaela V:
       Tiene 26 años, le gustan los artículos científicos / académicos y los lee para informarse sobre novedades, etc.
 Ingresa al sitio sólo para leerlos por lo cuál no crea cuenta por el momento.
 
+   * Graciela G:
+      Profesora universitaria, le interesa ver los trabajos de sus alumnos de los últimos años para mostrar en clase a sus nuevos alumnos cómo aplicaron alguno de los conocimientos adquiridos en su materia, para ello ingresa al sitio y busca lo relacionado a "estadística" utilizando el buscador / tags etc.
