@@ -111,9 +111,11 @@ Ingresa al sitio sólo para leerlos por lo cuál no crea cuenta por el momento.
 Un usuario desea dar a conocer la investigación que estuvo realizando últimamente por lo que decida entrar al sitio que ya había conocido e intenta publicar haciendo click en el botón correspondiente, cómo no está registrado, se le solicita registrarse, luego, continúa a la creación del artículo. completa los datos requeridos, carga los documentos y finaliza confirmando haciendo click en el botón correspondiente.
 
 ## Ver/Buscar Investigaciones
-   - General
+   - **General:**
       Un usuario desea ver que investigaciones fueron publicadas últimamente y/o relacionadas a un área de interés, para ello ingresa al sitio y mira su feed principal, o bien, utiliza el buscador principal para filtrar su feed ingresando texto y activando distintos filtros, entonces poder ver lo relacionado a lo que buscaba.
 
-   - Seguir perfil
+   - **Seguir perfil:**
       A un usuario le interesa mucho las investigaciones que publicó otro usuario, por lo cuál decide entrar a su perfil haciendo click en el link (nombre del otro usuario dónde salga) y una vez en el perfil, hacer click en el botón "seguir" para más adelante poder recibir un mejor feed y enterarse de futuras investigaciones de dicho usuario.
 
+## Revisión sobre investigación publicada:
+   A un usuario le gustó mucho una investigación y tiene conocimiento algo para expandirla/corregir/aportar contenido de la misma, por lo que decide intentar hacer una revisión sobre la misma, para lo cuál ingresa a la misma y comienza a escribir un comentario indicando que es una revisión haciendo click en botón/opción correspondiente, sube otro doc. que puede ser una copia editada del original, termina de escribir el texto del comentario y finaliza confirmando haciendo click en el botón correspondiente. dejando la revisión cómo "pendiente de aprobación" la cuál va a ser revisada por el autor/administradores del sitio.
