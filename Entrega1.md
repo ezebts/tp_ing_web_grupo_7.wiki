@@ -8,17 +8,17 @@ En primer lugar nos motiva a desarrollar el proyecto el hecho de que actualmente
 # 2. Análisis Competitivo
 
 ## Scribd
-    * Positivo:
-         - Es conocido
-         - Multiplataforma
-         - Integrado con redes sociales
-         - Está seccionado
+   * Positivo:
+        - Es conocido
+        - Multiplataforma
+        - Integrado con redes sociales
+        - Está seccionado
 
-    * Negativo:
-         - Es más multinacional
-         - Multicontenido, no es específico
-         - Es pago en gran parte, aunque ofrece prueba gratis
-         - No poseen directamente una funcionalidad de "contra-artículo" o seguimiento de revisiones/versiones sobre el mismo.
+   * Negativo:
+        - Es más multinacional
+        - Multicontenido, no es específico
+        - Es pago en gran parte, aunque ofrece prueba gratis
+        - No poseen directamente una funcionalidad de "contra-artículo" o seguimiento de revisiones/versiones sobre el mismo.
 
 ## Portal de noticias UCSE
    * Positivo:
