@@ -92,7 +92,7 @@ En primer lugar nos motiva a desarrollar el proyecto el hecho de que actualmente
    * **Administrador**: Administra el sitio y regula los artículos subidos así como también las revisiones o comentarios sobre uno específico.
    * **Anónimo**: Quien entre al sitio sin registro podrá ver un feed genérico de fue publicado y explorar una parte del sitio cómo leer artículos.
 
-## Perfiles de usuarios:
+## Perfiles de usuarios
    * Franco D:
       Tiene 23 años, estudiante avanzado universitario, está por iniciar su trabajo final de carrera y le gustaría algo de inspiración pudiendo ver otros trabajos para lo que ingresa al sitio y explora los artículos subidos, cómo le agradó se registra y sigue los perfiles que le interesen y comenta algunos trabajos para consultar dudas al autor, etc.
 
@@ -106,3 +106,4 @@ Ingresa al sitio sólo para leerlos por lo cuál no crea cuenta por el momento.
    * Graciela G:
       Profesora universitaria, le interesa ver los trabajos de sus alumnos de los últimos años para mostrar en clase a sus nuevos alumnos cómo aplicaron alguno de los conocimientos adquiridos en su materia, para ello ingresa al sitio y busca lo relacionado a "estadística" utilizando el buscador / tags etc.
 
+## 4. Escenarios de uso
