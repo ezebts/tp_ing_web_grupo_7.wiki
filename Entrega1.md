@@ -88,9 +88,9 @@ En primer lugar nos motiva a desarrollar el proyecto el hecho de que actualmente
 
 # 3. Identificación de usuarios:
    ## Clases de usuarios
-     * Investigador: Persona que lee y escribe artículos, tiene perfil, comenta/reacciona a artículos, tiene un feed. Debe registrarse en el sitio.
-     * Administrador: Administra el sitio y regula los artículos subidos así como también las revisiones o comentarios sobre uno específico.
-     * Anónimo: Quien entre al sitio sin registro podrá ver un feed genérico de fue publicado y explorar una parte del sitio cómo leer artículos.
+      * Investigador: Persona que lee y escribe artículos, tiene perfil, comenta/reacciona a artículos, tiene un feed. Debe registrarse en el sitio.
+      * Administrador: Administra el sitio y regula los artículos subidos así como también las revisiones o comentarios sobre uno específico.
+      * Anónimo: Quien entre al sitio sin registro podrá ver un feed genérico de fue publicado y explorar una parte del sitio cómo leer artículos.
 
    ## Perfiles de usuarios:
      * Franco D:
