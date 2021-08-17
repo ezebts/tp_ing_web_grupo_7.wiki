@@ -107,12 +107,12 @@ Ingresa al sitio sólo para leerlos por lo cuál no crea cuenta por el momento.
       Profesora universitaria, le interesa ver los trabajos de sus alumnos de los últimos años para mostrar en clase a sus nuevos alumnos cómo aplicaron alguno de los conocimientos adquiridos en su materia, para ello ingresa al sitio y busca lo relacionado a "estadística" utilizando el buscador / tags etc.
 
 ## 4. Escenarios de uso
-      ### Publicar Investigación
-            Un usuario desea dar a conocer la investigación que estuvo realizando últimamente por lo que decida entrar al sitio que ya había conocido e intenta publicar haciendo click en el botón corresponiente, cómo no está registrado, se le solicita registrarse, luego, continúa a la creación del artículo. completa los datos requeridos, carga los documentos y finaliza confirmando haciendo click en el botón correspondiente.
+### Publicar Investigación
+      Un usuario desea dar a conocer la investigación que estuvo realizando últimamente por lo que decida entrar al sitio que ya había conocido e intenta publicar haciendo click en el botón corresponiente, cómo no está registrado, se le solicita registrarse, luego, continúa a la creación del artículo. completa los datos requeridos, carga los documentos y finaliza confirmando haciendo click en el botón correspondiente.
 
-     ### Buscar Investigaciónes
-            Un usuario desea ver que investigaciones fueron publicadas últimamente relacionadas a un área de interés, para ello ingresa al sitio y utiliza el buscador principal para filtrar su feed ingresando texto y activando distintos filtros, entonces poder ver lo relacionado a lo que buscaba.
+### Buscar Investigaciónes
+      Un usuario desea ver que investigaciones fueron publicadas últimamente relacionadas a un área de interés, para ello ingresa al sitio y utiliza el buscador principal para filtrar su feed ingresando texto y activando distintos filtros, entonces poder ver lo relacionado a lo que buscaba.
 
-     ### Seguir perfil
-           A un usuario le interesa mucho las investigaciones que publicó otro usuario, por lo cuál decide entrar a su perfil haciendo click en el link (nombre del otro usuario dónde salga) y una vez en el perfil, hacer click en el botón "seguir" para más adelante poder recibir un mejor feed y enterarse de futuras investigaciones de dicho usuario.
+### Seguir perfil
+      A un usuario le interesa mucho las investigaciones que publicó otro usuario, por lo cuál decide entrar a su perfil haciendo click en el link (nombre del otro usuario dónde salga) y una vez en el perfil, hacer click en el botón "seguir" para más adelante poder recibir un mejor feed y enterarse de futuras investigaciones de dicho usuario.
 
