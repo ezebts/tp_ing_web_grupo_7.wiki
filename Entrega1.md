@@ -34,7 +34,7 @@ En primer lugar nos motiva a desarrollar el proyecto el hecho de que actualmente
      - Los que crean el contenido no son los usuarios sino los administradores del sitio/autores
      - No poseen directamente una funcionalidad de "contra-artículo" o seguimiento de revisiones/versiones sobre el mismo.
 
-### Redes Sociales
+## Redes Sociales
    * Positivo:
      - Ya utilizadas por los alumnos desde hace tiempo
      - Pueden recibir feedback directo al que ya están acostumbrados
@@ -45,7 +45,7 @@ En primer lugar nos motiva a desarrollar el proyecto el hecho de que actualmente
      - Son de propósito general
      - No poseen directamente una funcionalidad de "contra-artículo" o seguimiento de revisiones/versiones sobre el mismo.
 
-### Biblioteca
+## Biblioteca
    * Positivo:
      - La gente ya concurre cuando quiere leer sobre investigaciónes/artículos académicos
      - Comunidad específica de lectores/escritores
@@ -59,7 +59,7 @@ En primer lugar nos motiva a desarrollar el proyecto el hecho de que actualmente
      - Quizás llevaría un tiempito más encontrar lo que buscamos
      - Quizás es más complicado dar/obtener feedback
 
-### Diarios (Clásicos)
+## Diarios (Clásicos)
    * Positivo:
      - Ya gente lo utiliza para informarse
      - Publican cartas de lectores
@@ -73,7 +73,7 @@ En primer lugar nos motiva a desarrollar el proyecto el hecho de que actualmente
      - No es específico a lo académico / artículos académicos
      - No poseen directamente una funcionalidad de "contra-artículo" o seguimiento de revisiones/versiones sobre el mismo
 
-### Revistas
+## Revistas
    * Positivo:
      - No requiere de dispositivos/conexión a internet
      - Accesibles por casi todos
