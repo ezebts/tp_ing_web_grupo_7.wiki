@@ -7,7 +7,9 @@ La idea consiste en un sitio web relacionado al ámbito académico de la UCSE, p
 sus trabajos finales puedan hacerlo y mostrarlos al resto, la idea es que puedan subir sus trabajos en algún formato y el sitio pueda mostrarlos de forma
 atractiva dónde podrán recibir feedback de otras personas como comentarios, puntajes, además de compartirlo/recomendarlo a otros usuarios o en otras
 plataformas. La misma podría servir cómo inspiración para gente que esté pensando en su trabajo final, podría entrar, buscar, filtrar, etc. para analizar
-lo que ya otros hicieron.
+lo que ya otros hicieron. Cada usuario tendría su feed (cosas publicadas por otros) y su perfil donde tenga su info. y mostrar sus docs. publicados dónde 
+cada quien podrá "seguir" los perfiles que le interese o ser seguido por otros, todas las interacciones de otros se le avisará al usuario mediante notificaciones. Los comentarios en cada doc son como en la mayoría de las redes sociales, pero pensamos en agregar uno especial estilo "contra-articulo"
+dónde ese tipo de feedback se muestre distinto a un comentario normal pero sería como comentarle con otro doc. contra-argumentando el trabajo.
 
 # Revisión de otros sitios 2020
 
