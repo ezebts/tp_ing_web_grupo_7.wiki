@@ -46,42 +46,42 @@ En primer lugar nos motiva a desarrollar el proyecto el hecho de que actualmente
      - No poseen directamente una funcionalidad de "contra-artículo" o seguimiento de revisiones/versiones sobre el mismo.
 
 ### Biblioteca
-    * Positivo:
-      - La gente ya concurre cuando quiere leer sobre investigaciónes/artículos académicos
-      - Comunidad específica de lectores/escritores
-      - Accesible para todos (principalmente las públicas)
-      - Están seccionadas
-      - No requiere de dispositivos/conexión a internet
+   * Positivo:
+     - La gente ya concurre cuando quiere leer sobre investigaciónes/artículos académicos
+     - Comunidad específica de lectores/escritores
+     - Accesible para todos (principalmente las públicas)
+     - Están seccionadas
+     - No requiere de dispositivos/conexión a internet
 
-    * Negativo:
-      - Es muy general
-      - Hay que asistir presencial
-      - Quizás llevaría un tiempito más encontrar lo que buscamos
-      - Quizás es más complicado dar/obtener feedback
+   * Negativo:
+     - Es muy general
+     - Hay que asistir presencial
+     - Quizás llevaría un tiempito más encontrar lo que buscamos
+     - Quizás es más complicado dar/obtener feedback
 
 ### Diarios (Clásicos)
-    * Positivo:
-      - Ya gente lo utiliza para informarse
-      - Publican cartas de lectores
-      - Están seccionados
-      - Accesibles por casi todos
-      - No requiere de dispositivos/conexión a internet
+   * Positivo:
+     - Ya gente lo utiliza para informarse
+     - Publican cartas de lectores
+     - Están seccionados
+     - Accesibles por casi todos
+     - No requiere de dispositivos/conexión a internet
 
-    * Negativo:
-      - Quizás es más complicado dar/obtener feedback que los medios online
-      - Muchas personas los fueron reemplazando por otras alternativas online
-      - No es específico a lo académico / artículos académicos
-      - No poseen directamente una funcionalidad de "contra-artículo" o seguimiento de revisiones/versiones sobre el mismo
+   * Negativo:
+     - Quizás es más complicado dar/obtener feedback que los medios online
+     - Muchas personas los fueron reemplazando por otras alternativas online
+     - No es específico a lo académico / artículos académicos
+     - No poseen directamente una funcionalidad de "contra-artículo" o seguimiento de revisiones/versiones sobre el mismo
 
 ### Revistas
-    * Positivo:
-      - No requiere de dispositivos/conexión a internet
-      - Accesibles por casi todos
-      - Los folletos/boletines ya se usan dentro de universidades
-      - Existen específicas sobre lo académico/científico por lo cuál podrías subscribirte a lo que te interesa
+   * Positivo:
+     - No requiere de dispositivos/conexión a internet
+     - Accesibles por casi todos
+     - Los folletos/boletines ya se usan dentro de universidades
+     - Existen específicas sobre lo académico/científico por lo cuál podrías subscribirte a lo que te interesa
 
-    * Negativo:
-      - Acceder a algunas no es tan inmediato como acceder a una web/app
-      - Quizás es más complicado dar/obtener feedback
-      - Muchas personas las fueron reemplazando por otras alternativas online
-      - No poseen directamente una funcionalidad de "contra-artículo" o seguimiento de revisiones/versiones sobre el mismo
+   * Negativo:
+     - Acceder a algunas no es tan inmediato como acceder a una web/app
+     - Quizás es más complicado dar/obtener feedback
+     - Muchas personas las fueron reemplazando por otras alternativas online
+     - No poseen directamente una funcionalidad de "contra-artículo" o seguimiento de revisiones/versiones sobre el mismo
