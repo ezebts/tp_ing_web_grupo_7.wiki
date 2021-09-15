@@ -94,17 +94,17 @@ En primer lugar nos motiva a desarrollar el proyecto el hecho de que actualmente
 
 ## Perfiles de usuarios
    * Franco D:
-      Tiene 23 años, estudiante avanzado universitario, está por iniciar su trabajo final de carrera y le gustaría algo de inspiración pudiendo ver otros trabajos para lo que ingresa al sitio y explora los artículos subidos, cómo le agradó se registra y sigue los perfiles que le interesen y comenta algunos trabajos para consultar dudas al autor, etc.
+      Tiene 23 años, estudiante avanzado universitario, está por iniciar su trabajo final de carrera y le gustaría algo de inspiración pudiendo ver otros trabajos para lo que ingresa al sitio y explora los artículos subidos, cómo le agradó utiliza su notebook, se registra y sigue los perfiles que le interesen y comenta algunos trabajos para consultar dudas al autor, etc.
 
    * Gabriel G:
-      Tiene 24 años, estudiante avanzado universitario, finalizó su trabajo final de carrera y está tan contento con el resultado que le gustaría que otras personas vean su investigación/producto de la misma. Publica su artículo cargando el documento, dando una descripción del mismo y comienza a recibir feedback de la comunidad mediante comentarios y realiza/recibe algunas revisiones sobre el mismo.
+      Tiene 24 años, estudiante avanzado universitario, finalizó su trabajo final de carrera y está tan contento con el resultado que le gustaría que otras personas vean su investigación/producto de la misma. Publica su artículo cargando el documento desde una tablet, dando una descripción del mismo y comienza a recibir feedback de la comunidad mediante comentarios y realiza/recibe algunas revisiones sobre el mismo.
 
    * Micaela V:
       Tiene 26 años, le gustan los artículos científicos / académicos y los lee para informarse sobre novedades, etc.
-Ingresa al sitio sólo para leerlos por lo cuál no crea cuenta por el momento.
+Ingresa al sitio desde su smartphone sólo para leerlos por lo cuál no crea cuenta por el momento.
 
    * Graciela G:
-      Profesora universitaria, le interesa ver los trabajos de sus alumnos de los últimos años para mostrar en clase a sus nuevos alumnos cómo aplicaron alguno de los conocimientos adquiridos en su materia, para ello ingresa al sitio y busca lo relacionado a "estadística" utilizando el buscador / tags etc.
+      Profesora universitaria, tiene 42 años, le interesa ver los trabajos de sus alumnos de los últimos años. Desde una computadora de escritorio proyecta la página en clase a sus nuevos alumnos para mostrar cómo aplicaron alguno de los conocimientos adquiridos en su materia, para ello ingresa al sitio y busca lo relacionado a "estadística" utilizando el buscador / tags etc.
 
 # 4. Escenarios de uso
 ## Publicar Investigación
