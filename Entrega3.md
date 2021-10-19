@@ -16,3 +16,5 @@ En el siguiente diagrama de páginas representamos las páginas necesarias para 
 Nos pareció pertinente representar solo el estado de la publicación ya que los estados de los otros contenidos son muy simples para la Entrega3.
 
 ![](https://github.com/ezebts/tp_ing_web_grupo_7/blob/main/imagenes_wiki/estado_publicacion.png)
+
+![](https://github.com/ezebts/tp_ing_web_grupo_7/blob/main/imagenes_wiki/Flujo_paginas_entrega3_corregido.png)
