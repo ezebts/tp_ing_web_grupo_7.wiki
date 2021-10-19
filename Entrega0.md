@@ -1,5 +1,6 @@
 # Integrantes:
 * Ezequiel Bitschin
+* Juan Pablo Carena
 * Juan Yacovino
 
 # Idea:
