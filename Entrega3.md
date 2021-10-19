@@ -11,7 +11,7 @@ En el siguiente diagrama de páginas representamos las páginas necesarias para 
 
 ![](https://github.com/ezebts/tp_ing_web_grupo_7/blob/main/imagenes_wiki/flujo_paginas_entrega3.png)
 
-Corregido:
+
 ![](https://github.com/ezebts/tp_ing_web_grupo_7/blob/main/imagenes_wiki/Flujo_paginas_entrega3_corregido.png)
 
 ## Diagrama de estado
